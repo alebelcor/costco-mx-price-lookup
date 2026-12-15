@@ -9,14 +9,22 @@ Fetch the current price of a product from [Costco Mexico](https://www.costco.com
 
 ## Usage
 
+Install the package:
+
+```bash
+pnpm add "github:alebelcor/costco-mx-price-lookup" --allow-build="costco-mx-price-lookup@git+https://github.com/alebelcor/costco-mx-price-lookup.git"
+```
+
+Use the package:
+
 ```typescript
 import { getProductPrice } from "costco-mx-price-lookup";
 
 const price = await getProductPrice(
-    // https://costco.com.mx/p/669234
-    "669234",
+  // https://costco.com.mx/p/669234
+  "669234",
 
-    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+  "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
 );
 
 console.log(price); // 419
