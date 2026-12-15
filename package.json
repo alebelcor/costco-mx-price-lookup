@@ -18,7 +18,8 @@
     "lint:format": "vp format . --check",
     "lint:package": "publint run --level=error --strict=true",
     "lint:types": "tsc",
-    "test": "vp test"
+    "test": "vp test",
+    "prepare": "pnpm build"
   },
   "devDependencies": {
     "@types/node": "26.6.12",
