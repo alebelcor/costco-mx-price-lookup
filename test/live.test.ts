@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vite-plus/test";
 
-import { getProductPrice } from "../src/index.ts";
+import { getProductPrice } from "../src/index";
 
 const LIVE = process.env.COSTCO_LIVE_TEST === "1";
 const USER_AGENT =

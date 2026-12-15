@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from "vite-plus/test";
 
-import { getProductPrice } from "../src/index.ts";
+import { getProductPrice } from "../src/index";
 
 const USER_AGENT =
   "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36";
@@ -24,7 +24,9 @@ describe("getProductPrice", () => {
     const fetchStub = vi.fn();
     vi.stubGlobal("fetch", fetchStub);
 
-    await expect(getProductPrice("669234", "")).rejects.toThrow("userAgent must be a non-empty string");
+    await expect(getProductPrice("669234", "")).rejects.toThrow(
+      "userAgent must be a non-empty string",
+    );
     expect(fetchStub).not.toHaveBeenCalled();
   });
 
