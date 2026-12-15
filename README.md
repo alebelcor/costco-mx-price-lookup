@@ -13,7 +13,9 @@ Fetch the current price of a product from [Costco Mexico](https://www.costco.com
 import { getProductPrice } from "costco-mx-price-lookup";
 
 const price = await getProductPrice(
-    "669234", // http://costco.com.mx/p/669234
+    // https://costco.com.mx/p/669234
+    "669234",
+
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
 );
 
